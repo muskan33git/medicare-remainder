@@ -1,0 +1,177 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+}
+
+header{
+    background:#0b4f6c;
+    color:white;
+    text-align:center;
+    padding:25px;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+
+header h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.form-box,
+.list-box{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.form-box h2,
+.list-box h2{
+    color:#0b4f6c;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#00b4d8;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#0b4f6c;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:17px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    background:#0077b6;
+}
+
+.medicine-card{
+    background:#f7f9fc;
+    border-left:6px solid #00b4d8;
+    border-radius:10px;
+    padding:15px;
+    margin-bottom:18px;
+    animation:fade .4s;
+}
+
+.medicine-card h3{
+    color:#0b4f6c;
+    margin-bottom:8px;
+}
+
+.medicine-card p{
+    margin:6px 0;
+    color:#444;
+}
+
+.actions{
+    margin-top:15px;
+    display:flex;
+    gap:10px;
+}
+
+.complete-btn,
+.delete-btn{
+    flex:1;
+    padding:10px;
+    border:none;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.complete-btn{
+    background:#2ecc71;
+}
+
+.complete-btn:hover{
+    background:#27ae60;
+}
+
+.delete-btn{
+    background:#e74c3c;
+}
+
+.delete-btn:hover{
+    background:#c0392b;
+}
+
+.completed{
+    opacity:.6;
+    text-decoration:line-through;
+}
+
+footer{
+    background:#0b4f6c;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:30px;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:768px){
+
+.container{
+    grid-template-columns:1fr;
+}
+
+header h1{
+    font-size:30px;
+}
+
+header p{
+    font-size:16px;
+}
+
+}
